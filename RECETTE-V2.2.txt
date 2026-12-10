@@ -1,0 +1,32 @@
+PARENTHÉSIA V2.2 — ÉTAT DE RECETTE / 10 décembre 2026
+
+Périmètre : V1.7 §21–22 et dossier de lancement v0.1, lot V2.2.
+Les documents de référence ont été relus. Cinq maquettes utilisées pour l’identité et les regroupements.
+Illustrations extraites des maquettes et ressources aquarelle V2.1 ; écran HTML responsive et non image figée.
+Correction voulue : smileys plutôt que météo, pas de jauge de bien-être, pas de notifications activées.
+
+CONTRÔLES RÉALISÉS (Node.js, stockage et DOM simulés)
+OK — syntaxe JavaScript app, aperçu autonome et service worker.
+OK — rendu logique des cinq espaces et des 16 vues, accès aux 11 rubriques héritées.
+OK — copie explicite de l’ancien JSON fictif, conservation des accents, notes, champs additionnels et horaires.
+OK — clé de stockage de l’ancienne app inchangée ; doublons du test non écrasés.
+OK — écriture/relecture des pensées et des tâches ; choix d’ambiance et préférences persistants dans le stockage simulé.
+OK — rejet des dates et fichiers invalides ; stockage corrompu protégé de l’écrasement.
+OK — échappement du texte saisi dans le HTML.
+ATTENTION : aucun test n’a utilisé les notes réelles de l’utilisateur.
+
+NON TESTÉ — navigateur réel bloqué par sa politique d’accès dans l’environnement de développement.
+À vérifier sur iPhone / Safari (et ensuite Android) :
+[ ] Affichage mobile, contrastes, boutons et cinq onglets ; aucune zone masquée.
+[ ] Choix d’ambiance, pensée suivante, désactivation des pensées et animations.
+[ ] Ajouter un rendez-vous / une tâche, modifier l’intitulé et cocher la tâche.
+[ ] Changer de date, enregistrer une humeur et une pensée fictives, une fleur souvenir.
+[ ] Fermer puis rouvrir : les données et préférences restent présentes.
+[ ] Export JSON, import du fichier de test, seconde importation : aucun doublon écrasé.
+[ ] Ouvrir Mon petit jardin : les anciennes données sont intactes.
+[ ] Installer le test ; ouvrir une fois en ligne puis vérifier le mode avion et relancer.
+[ ] Vérifier la nouvelle icône et le raccourci distinct.
+[ ] Vérifier qu’aucune donnée personnelle n’est dans GitHub.
+
+Décision : LOT DE TEST LOCAL, non publié. GO production interdit avant recette sur appareil,
+validation utilisateur, sécurité et vérifications juridiques. V2.3–V4 restent à développer.

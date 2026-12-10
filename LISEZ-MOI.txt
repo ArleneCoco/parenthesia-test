@@ -1,0 +1,57 @@
+PARENTHÉSIA — V2.2 / PREMIER LOT DE TEST
+10 décembre 2026 • Un instant pour soi.
+Organiser sa vie sans oublier de la vivre.
+
+IMPORTANT — Ne remplace pas Mon petit jardin. Cette version est indépendante.
+Aucun compte, serveur, notification active, synchronisation ou partage familial.
+Les sept autres univers, 42 autres ambiances et fonctions avancées sont à développer.
+Le nom et le logo sont retenus artistiquement, sous réserve de vérification juridique.
+
+1. SAUVEGARDER AVANT LE TEST
+Ouvre l’application actuelle Mon petit jardin, puis Historique et sauvegardes.
+Appuie sur Exporter toutes mes journées (.json). Conserve le fichier dans Fichiers,
+dans un emplacement privé. Ne publie jamais ce fichier sur GitHub.
+Garde l’ancienne application et son raccourci installés.
+
+2. ESSAYER LA VERSION
+Le fichier Parenthesia-V2.2-apercu.html (fourni séparément) est autonome, sans installation.
+Ouvre-le dans un navigateur capable d’exécuter JavaScript. L’aperçu Fichiers sur iPhone
+peut ne pas exécuter JavaScript ou ne pas conserver les données ; utilise des données fictives.
+Pour le test installable, décompresse le ZIP et suis l’étape 3.
+
+3. METTRE EN LIGNE UNE VERSION DE TEST GRATUITE
+Créer un NOUVEAU dépôt GitHub distinct, par exemple parenthesia-test (ne pas utiliser
+le dépôt mon-petit-jardin). Créer le dépôt public seulement si tu acceptes que le code
+soit visible. Les fichiers fournis ne contiennent aucune note personnelle.
+Depuis Add file > Upload files, importer les fichiers du dossier décompressé à la racine
+(index.html, app.css, app.js, sw.js, manifest.webmanifest, tous les fichiers .webp, .svg, .png).
+Ne pas importer de sauvegarde .json personnelle. Les fichiers LISEZ-MOI et RECETTE
+sont des guides, pas des fichiers requis pour l’app.
+Dans Settings > Pages, choisir Deploy from a branch, main, / (root), Save.
+Ouvrir l’URL affichée par GitHub Pages dans Safari. Vérifier la version TEST.
+Sur iPhone : bouton Partager > Sur l’écran d’accueil > Ajouter. Ne supprime pas l’ancien raccourci.
+Aucune URL de test n’a été créée automatiquement. Ne pas utiliser cette version pour un
+lancement public : faire la recette avant tout remplacement ou publication sur un Store.
+
+4. RÉCUPÉRER MES JOURNÉES (COPIE, PAS DÉPLACEMENT)
+Dans Parenthésia test > Mon journal > Historique et sauvegardes, importer le fichier JSON
+exporté. Une confirmation indique le nombre de journées nouvelles et de doublons.
+Les journées déjà présentes dans le test ne sont jamais remplacées par cet import.
+Si les deux sites partagent le même stockage, le bouton Copier les journées de Mon petit jardin
+peut fonctionner. Si ce n’est pas le cas, utiliser le fichier exporté. Sur iOS, les PWA
+installées peuvent avoir des stockages distincts. Aucune copie n’est faite sans confirmation.
+Les préférences (ambiance, pensées, animation) de la version de test sont indépendantes.
+Exporter aussi une sauvegarde du test après utilisation. Les fichiers JSON ne sont pas chiffrés.
+
+5. RECETTE À EFFECTUER SUR IPHONE
+Suivre RECETTE-V2.2.txt. Tester avec des notes fictives avant d’importer des données privées.
+Ne pas supprimer les anciennes données ni désinstaller l’ancien raccourci.
+
+TECHNIQUE
+Clé de stockage test : parenthesia:v22:test:days ; ancien format JSON version 1 conservé.
+Clé ancienne : mon-petit-jardin:v1 (lecture uniquement sur demande, jamais écrite par le test).
+Pas de dépendances externes, pas de suivi analytique, pas d’envoi automatique. Cache PWA isolé.
+Le mode hors ligne est prévu par le service worker ; il reste à vérifier sur appareil cible.
+Les fichiers d’icône 180/192/512/1024 et les masters SVG sont fournis pour la suite du projet.
+Une vraie fiche Store, une application signée, la sécurité multi-utilisateurs et les droits
+sur le nom/logo devront être validés avant un lancement public.
